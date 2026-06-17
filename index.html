@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Brand Studio – Hero</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     FULL-SCREEN BACKGROUND SLIDESHOW
+     To use your own images: replace src="..." 
+     with your file path e.g. src="images/photo.jpg"
+     Add or remove .bg-slide divs freely.
+═══════════════════════════════════════════ -->
+<div id="bgSlider" class="bg-slider">
+
+  <div class="bg-slide active">
+    <img src="wellbell-2.jpg" alt="slide 1" />
+  </div>
+
+  <div class="bg-slide">
+    <img src="wellbell-3.jpg" alt="slide 2" />
+  </div>
+
+  <div class="bg-slide">
+    <img src="wellbell-3.jpg" alt="slide 3" />
+  </div>
+
+  <div class="bg-slide">
+    <img src="bearbag-1.jpg" alt="slide 4" />
+  </div>
+
+  <div class="bg-slide">
+    <img src="bearbag-2.jpg" alt="slide 5" />
+  </div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════
+     HERO CONTENT LAYER (sits above background)
+═══════════════════════════════════════════ -->
+<div id="heroWrapper">
+
+  <!-- SINGLE NAV (only one) -->
+  <nav>
+    <div class="logo-box">
+      <span class="la">a</span>
+      <span class="ld"></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li class="active-pill"><a href="#">Process &amp; Fees</a></li>
+      <li><a href="#">Work</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Process &amp; Fees</a></li>
+      <li><a href="#">Work</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO BODY -->
+  <div class="hero-body">
+
+    <!-- Left slide line indicators -->
+    <div class="slide-lines" id="slideLines"></div>
+
+    <!-- Headline + CTA -->
+    <div class="hero-text">
+     
+      
+    </div>
+
+    <!-- Slide counter bottom-right -->
+    <div class="slide-counter">
+      <span id="curNum">01</span> / <span id="totNum">05</span>
+    </div>
+
+  </div><!-- /hero-body -->
+
+  <!-- Pack Xpro branding bottom-left -->
+  <div class="bottom-brand">
+    <div class="packxpro">
+      <span class="we">we are</span>
+      <div class="pl">pack</div>
+      <div class="xl"><span class="xd"></span>xpro</div>
+    </div>
+    
+  </div>
+
+</div><!-- /heroWrapper -->
+
+<!-- AWARDS RIBBON -->
+<div class="awards-ribbon">
+  <div class="ribbon-body">
+    <span class="rs">★</span>
+    <span class="rt">awards</span>
+  </div>
+</div>
+
+<!-- PROGRESS BAR -->
+<div id="progressBar"></div>
+
+
+<!-- ═══════════════════════════════════════════
+     HORIZONTAL PANELS SECTION
+═══════════════════════════════════════════ -->
+<section class="horizontal-section">
+  <div class="sticky-wrapper">
+    <div class="horizontal-track" id="horizontalTrack">
+
+      <div class="panel">
+        <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/6524cfec56e369dac8182413_visual-identity-vinesia%20copy.avif" alt="Vinesia">
+      </div>
+
+      <div class="panel">
+        <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/649c51c2c2196aa3aa259934_ai%20design.avif" alt="AI Design">
+      </div>
+
+      <div class="panel">
+        <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/63ef10a6854a6393f236669e_News-media-.avif" alt="News Media">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     STUDIO SECTION
+═══════════════════════════════════════════ -->
+<section class="studio-section" id="studioSection">
+  <div class="red-dot dot-a"></div>
+  <div class="red-dot dot-b"></div>
+  <div class="red-dot dot-c"></div>
+
+  <div class="studio-content">
+    <h2 class="studio-title">
+      17Seven is an award<br>
+      winning branding, website<br>
+      &amp; product design studio for<br>
+      <em>tech &amp; lifestyle</em> brands.
+    </h2>
+
+    <div class="studio-right">
+      <p>We help world's most exciting B2B SaaS, tech, fashion, beauty, lifestyle and forward thinking brands with branding, custom website design, digital design strategy, user experience and crafting rich aesthetics.</p>
+      <p>For us, design is our way of telling stories and connecting with human emotions.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>18<span>+</span></h3>
+        <p>Years of design experience in industry</p>
+      </div>
+      <div class="stat">
+        <h3>350<span>+</span></h3>
+        <p>Success stories crafted with design</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     SERVICES HORIZONTAL SECTION
+═══════════════════════════════════════════ -->
+<section class="services-horizontal-section">
+  <div class="services-sticky">
+
+    <div class="services-header" id="servicesHeader">
+      <div class="services-arrow">↗</div>
+      <div class="services-info">
+        <h3>What we do</h3>
+        <p>We make your brand look as bold as your vision and noticeable among your closest competitors!</p>
+        <a href="#">Our Services</a>
+      </div>
+    </div>
+
+    <div class="service-next-arrow">→</div>
+
+    <div class="services-track" id="servicesTrack">
+
+      <div class="service-card">
+        <div class="service-box yellow">
+          <span class="vertical-text">01. BRANDING &amp; VISUAL IDENTITY DESIGN</span>
+          <span class="number">01</span>
+        </div>
+        <div class="service-content">
+          <h2>Branding<span>.</span></h2>
+          <p>Unique branding &amp; visual identity design helps your customers emotionally connect with your brand and makes you stand-out big.</p>
+          <div class="features">
+            <b>Stand-out from crowd.</b><b>Earn customers trust.</b>
+            <b>2x your conversions.</b><b>Win funding.</b>
+          </div>
+          <a class="service-btn" href="#">See our branding services</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-box orange">
+          <span class="vertical-text">02. WEBSITE DESIGN</span>
+          <span class="number">02</span>
+        </div>
+        <div class="service-content">
+          <h2>Website<span>.</span></h2>
+          <p>Right website design strategy brings out the volume of transformation in results &amp; increase in revenue.</p>
+          <div class="features">
+            <b>Marketing.</b><b>SaaS.</b>
+            <b>Corporate.</b><b>eCommerce.</b>
+          </div>
+          <a class="service-btn" href="#">See our webdesign services</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-box pale">
+          <span class="vertical-text">03. PRODUCT DESIGN</span>
+          <span class="number">03</span>
+        </div>
+        <div class="service-content">
+          <h2>Product<span>.</span></h2>
+          <p>Thoughtful UI-UX design helps user retention &amp; converts curious trial users into happy customers.</p>
+          <div class="features">
+            <b>UI-UX Design.</b><b>Web apps.</b>
+            <b>iOS — Android.</b><b>SaaS.</b>
+          </div>
+          <a class="service-btn" href="#">See our UI/UX design services</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-box cyan">
+          <span class="vertical-text">04. WEBSITE DEVELOPMENT</span>
+          <span class="number">04</span>
+        </div>
+        <div class="service-content">
+          <h2>Webflow<span>.</span></h2>
+          <p>Bringing your website live with stunning interactions &amp; CMS with Webflow engineering.</p>
+          <div class="features">
+            <b>HTML &amp; CSS.</b><b>Interactions.</b>
+            <b>Animation.</b><b>CMS.</b>
+          </div>
+          <a class="service-btn" href="#">Work with us</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     ATTENTION SECTION
+═══════════════════════════════════════════ -->
+<section class="attention-section">
+  <div class="attention-sticky">
+    <div class="attention-intro" id="attentionIntro">
+      <span>↗</span>
+      <div>
+        <h3>Get the attention of your customers<br>&amp; investors instantly.</h3>
+        <p>Our B2B creative design agency serves the unique<br>demands of early-stage startups. It helps you with —</p>
+      </div>
+    </div>
+
+    <div class="attention-line line-top"></div>
+    <div class="attention-line line-bottom"></div>
+
+    <div class="attention-list" id="attentionList">
+      <h2>Increase Conversions</h2>
+      <h2>10x Brand Equity</h2>
+      <h2>Increase ROI</h2>
+      <h2>Fundraise with confidence</h2>
+      <h2>Connect emotionally</h2>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FEATURED WORK SECTION
+═══════════════════════════════════════════ -->
+<section class="featured-work-section">
+  <div class="featured-sticky">
+    <div class="featured-arrow">↓</div>
+    <div class="featured-title">
+      <em>Featured</em>
+      <h2>Wo<span class="red-dot-title dot-left"></span>rk<span class="red-dot-title dot-right"></span></h2>
+    </div>
+  </div>
+
+  <section class="work-grid-section">
+    <div class="work-grid">
+      <a href="#" class="work-item">
+        <div class="work-img">
+          <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/659177711c9471b3071a5b4c_work-thumbnail-opt.avif" alt="Vinesia">
+          <span class="hit-cursor">Hit Me</span>
+        </div>
+        <div class="work-info">
+          <div>
+            <h3>Vinesia</h3>
+            <p>Brand Visual Identity &amp; Website design for a wine investment platform</p>
+          </div>
+          <span class="tag-pill">BLOCKCHAIN</span>
+        </div>
+      </a>
+
+      <a href="#" class="work-item">
+        <div class="work-img">
+          <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/63e4bcb94a70a134df857edf_work-futuroot.png" alt="Futuroot">
+          <span class="hit-cursor">Hit Me</span>
+        </div>
+        <div class="work-info">
+          <div>
+            <h3>Futuroot</h3>
+            <p>Brand Visual Identity, Website design &amp; development for a B2B enterprise process management platform</p>
+          </div>
+          <span class="tag-pill">TECH</span>
+        </div>
+      </a>
+    
+
+    <a href="#" class="work-item">
+      <div class="work-img">
+          <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/63e4bcb9adc532051a1dfc7c_dm.png" alt="Dont Memorise">
+         <span class="hit-cursor">Hit Me</span>
+        </div>
+        <div class="work-info">
+          <div>
+            <h3>Dont Memorise</h3>
+            <p>Brand Visual Identity &amp; Website design for an online education platform</p>
+          </div>
+          <span class="tag-pill">EDTECH</span>
+        </div>
+      </a>
+
+      <a href="#" class="work-item">
+      <div class="work-img">
+       <img src="https://cdn.prod.website-files.com/63e07929e9775354b962403e/63e4bcbacde96a0d4d946bcc_work-elan2.png" alt="Elan Accessories">
+       <span class="hit-cursor">Hit Me</span>
+      </div>
+        <div class="work-info">
+          <div>
+            <h3>Elan Accessories</h3>
+            <p>Brand Visual Identity, Website &amp; Webflow for a luxury lifestyle accessories brand</p>
+          </div>
+          <span class="tag-pill">LIFESTYLE</span>
+        </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+ 
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     RESULTS SECTION
+═══════════════════════════════════════════ -->
+<section class="results-section">
+  <div class="results-left">
+    <h2><span>The</span><br>Results &amp; Impacts</h2>
+  </div>
+
+  <div class="results-right">
+    <div class="video-box">
+      <a href="https://youtu.be/4gyJe7plsI4" target="_blank">
+        <img src="https://img.youtube.com/vi/4gyJe7plsI4/maxresdefault.jpg" alt="Video Thumbnail">
+        <span class="play-btn">▶</span>
+      </a>
+    </div>
+
+    <div class="testimonial-card">
+      <p>Team 17Seven successfully completed the redesign, resulting in hefty increase in leads.</p>
+      <p>Our conversions are threefold compared to what we started with. 17Seven's work enabled us to increase the website's traffic by five times.</p>
+      <div class="profile">
+        <div class="profile-avatar">VN</div>
+        <div>
+          <h4>Vignesh Naidu</h4>
+          <span>Deputy VP in Digital team at Capital First</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <p>Working with 17Seven team for our visual identity and UX/UI revamp has been an absolute delight.</p>
+      <p>They exceeded all expectations and continuously went the extra mile to ensure our satisfaction.</p>
+      <div class="profile">
+        <div class="profile-avatar">AM</div>
+        <div>
+          <h4>Aakash Mirchandani</h4>
+          <span>Founder, Villas on Rent</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <p>We liked the innovative methodology they came up with while working on our digital brand identity.</p>
+      <p>Their approach to strategy, design and execution was impressive and result-driven.</p>
+      <div class="profile">
+        <div class="profile-avatar">CL</div>
+        <div>
+          <h4>Client Name</h4>
+          <span>Marketing Head</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PROCESS SECTION
+═══════════════════════════════════════════ -->
+<section class="process-section">
+  <div class="process-grain"></div>
+  <div class="process-line line-one"></div>
+  <div class="process-line line-two"></div>
+
+  <div class="process-title">
+    <h2>
+      This is<br>
+      <span>how</span><br>
+      we do<br>
+      it<span class="dot-red">.</span>
+    </h2>
+  </div>
+
+  <div class="process-content">
+    <h4>Crafting rich<br>aesthetics to<br>its core</h4>
+    <p>17Seven is a design studio working remotely with our globally situated clients while being headquartered in Mumbai, India.</p>
+    <p>Our strong focus on producing high quality &amp; emotional designs for B2B SaaS tech startups, enterprises and beauty, skin-care, fashion brands across the globe.</p>
+    <a href="#">Our Studio</a>
+  </div>
+
+  <div class="wave-lines">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="dot dot-1"></div>
+  <div class="dot dot-2"></div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER SECTION
+═══════════════════════════════════════════ -->
+<section class="footer-section">
+  <div class="footer-grain"></div>
+  <div class="footer-waves footer-waves-top"></div>
+  <div class="footer-waves footer-waves-bottom"></div>
+
+  <div class="footer-dots">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="footer-content">
+    <h3>Have an idea?</h3>
+    <h2>Let's Talk!</h2>
+
+    <nav>
+      <a href="#">Home.</a>
+      <a href="#">What we do.</a>
+      <a href="#">Our Work.</a>
+      <a href="#">Our Studio.</a>
+      <a href="#">Blog.</a>
+      <a href="#">Let's talk.</a>
+    </nav>
+
+    <div class="awards">
+      <div>
+        <strong>Clutch</strong>
+        <p>4.9 AVG. SCORE<br>BASED ON CLIENT REVIEWS</p>
+      </div>
+      <div>
+        <strong>awwwards</strong>
+        <p>TOP DESIGN STUDIO<br>GLOBALLY</p>
+      </div>
+      <div>
+        <strong>sortlist</strong>
+        <p>FEATURED WEB DESIGN<br>AGENCY IN UAE</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <p>Copyright © 2012 - 2025</p>
+      <p>Privacy Policy — Terms of Use</p>
+    </div>
+    <div class="socials">
+      <a href="#">IN</a> /
+      <a href="#">INS</a> /
+      <a href="#">TW</a> /
+      <a href="#">FB</a> /
+      <a href="#">BE</a> /
+      <a href="#">DR</a>
+    </div>
+    <h4>We<br>Craft<br>Emot<br>ions.</h4>
+  </div>
+</section>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
